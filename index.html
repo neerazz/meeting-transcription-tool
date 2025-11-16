@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Transcription Tool</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #0366d6;
+            border-bottom: 2px solid #e1e4e8;
+            padding-bottom: 10px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #0366d6;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 5px;
+        }
+        .btn:hover {
+            background: #0256c5;
+        }
+        code {
+            background: #f6f8fa;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .feature-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e1e4e8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Meeting Transcription Tool</h1>
+    
+    <p>A Python-based CLI to transcribe audio files using OpenAI Whisper for transcription and <code>pyannote.audio</code> for speaker diarization.</p>
+    
+    <div>
+        <a href="https://github.com/neerazz/meeting-transcription-tool" class="btn">View on GitHub</a>
+        <a href="https://github.com/neerazz/meeting-transcription-tool#readme" class="btn">Documentation</a>
+    </div>
+    
+    <h2>Features</h2>
+    <ul class="feature-list">
+        <li>📝 <strong>Transcription:</strong> High-quality speech-to-text conversion using OpenAI Whisper</li>
+        <li>🎤 <strong>Speaker Diarization:</strong> Identify and label different speakers in the audio</li>
+        <li>⏱️ <strong>Timestamps:</strong> Precise timing for each transcribed segment</li>
+        <li>📊 <strong>Multiple Output Formats:</strong> Support for various output file formats</li>
+        <li>🚀 <strong>Easy to Use:</strong> Simple command-line interface</li>
+    </ul>
+    
+    <h2>Quick Start</h2>
+    <p>Clone the repository and install dependencies:</p>
+    <pre><code>git clone https://github.com/neerazz/meeting-transcription-tool.git
+cd meeting-transcription-tool
+pip install -r requirements.txt</code></pre>
+    
+    <h2>Disclaimer</h2>
+    <p>This is a proof-of-concept project and is not intended for use in production environments. It is a demonstration of how to combine speech-to-text and speaker diarization technologies to create a meeting transcription tool.</p>
+    
+    <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #e1e4e8; text-align: center; color: #666;">
+        <p>&copy; 2024 Meeting Transcription Tool | <a href="https://github.com/neerazz">@neerazz</a></p>
+    </footer>
+</body>
+</html>
